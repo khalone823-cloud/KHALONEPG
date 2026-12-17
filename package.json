@@ -1,0 +1,9 @@
+{
+  "name": "pixel-realm-online",
+  "version": "1.0.0",
+  "description": "도트 멀티플레이 RPG - 픽셀 렐름 온라인",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}

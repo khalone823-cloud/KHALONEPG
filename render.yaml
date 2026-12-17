@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: pixel-realm-online
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SAVE_SECRET
+        generateValue: true
